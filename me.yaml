@@ -1,0 +1,9 @@
+name: Syed
+role: Engineer
+day: 13
+skills: 
+  - Currently learning
+  - Python
+laptop:
+  os: ubuntu
+  ram: 16
